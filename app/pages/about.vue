@@ -44,7 +44,7 @@
         <div>
           <h2 class="text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl lg:text-5xl">Hey  I
             am
-            <br class="block sm:hidden" />Naza Vanjova
+            <br class="block sm:hidden" />Naza Vanjova.
           </h2>
           <p class="max-w-lg mt-3 text-xl leading-relaxed text-gray-600 dark:text-gray-300 md:mt-8">
             Amet minim mollit non deserunt
